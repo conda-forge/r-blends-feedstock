@@ -1,4 +1,4 @@
-{% set version = '0.1.1' %}
+{% set version = "0.1.2" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/blends_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/blends/blends_{{ version }}.tar.gz
-  sha256: ed6b0d5263dc523aa51b3817f9b2c8aa233362822c3a73891910d011e03e99e4
+  sha256: b6d2bf00f9e2707166734b72bf4fe6de33c097da7296c7fd56278768ad7c6a26
 
 build:
   number: 0
@@ -30,10 +30,12 @@ requirements:
     - r-base
     - r-rlang
     - r-scales
+    - r-vctrs
   run:
     - r-base
     - r-rlang
     - r-scales
+    - r-vctrs
 
 test:
   commands:
@@ -44,8 +46,7 @@ about:
   home: https://davidhodge931.github.io/blends/
   dev_url: https://github.com/davidhodge931/blends
   license: MIT
-  summary: Colour blend functions. These functions make it easier to blend colours and palettes
-    using digital blend modes such as multiply, screen, and overlay.
+  summary: Colour blend functions. These functions make it easier to blend colours and palettes using digital blend modes such as multiply, screen, and overlay.
   license_family: MIT
   license_file:
     - '{{ environ["PREFIX"] }}/lib/R/share/licenses/MIT'

@@ -3,7 +3,7 @@
 
 package:
   name: r-blends
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b6d2bf00f9e2707166734b72bf4fe6de33c097da7296c7fd56278768ad7c6a26
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
